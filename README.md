@@ -15,7 +15,7 @@ Nếu Windows cảnh báo, bấm **More info** rồi chọn **Run anyway**.
 ## Cách 2: Chạy từ mã nguồn
 **Yêu cầu:** Cài VS Code và Node.js.
 
-1. Cài [Node.js](https://nodejs.org) bản LTS hoặc bản install.
+1. Cài [Node.js](https://nodejs.org) bản LTS hoặc bản installer.
 2. Bấm **Code**, chọn **Download ZIP**, rồi giải nén.
 3. Mở Command Prompt tại thư mục có file `main.js`.
 4. Chạy lệnh sau (lần đầu cần mạng):
